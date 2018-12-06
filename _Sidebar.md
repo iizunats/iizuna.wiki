@@ -2,7 +2,7 @@
   - [AbstractComponent](https://github.com/Nano1237/iizuna/wiki/AbstractComponent)
   - [Template](https://github.com/Nano1237/iizuna/wiki/Template)
 - Decorators
-  - Component
+  - [Component](https://github.com/Nano1237/iizuna/wiki/Component)
   - Debounce
   - ElementAttribute
   - EventListener
