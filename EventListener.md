@@ -2,7 +2,7 @@ This decorator is meant for methods of a component. It can also be used in combi
 
 Using this decorator, event listeners can quickly and easily be attached on elements of the component.
 
-The first paramter of the decorator is an optional indication for which event the listener should be defined. If this parameter is left blank, the name of the method is used as the event name.
+The **first** paramter of the decorator is an optional indication for which event the listener should be defined. If this parameter is left blank, the name of the method is used as the event name.
 
 ```typescript
 @Component({
