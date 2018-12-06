@@ -22,4 +22,4 @@
 - Interfaces
   - OnReady
 - Polyfills
-  - CustomEvents
+  - [CustomEvents](https://github.com/Nano1237/iizuna/wiki/CustomEvents)
