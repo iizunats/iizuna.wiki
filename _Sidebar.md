@@ -1,5 +1,5 @@
 - Classes
-  - AbstractComponent
+  - [AbstractComponent](https://github.com/Nano1237/iizuna/wiki/AbstractComponent)
   - Template
 - Decorators
   - Component
