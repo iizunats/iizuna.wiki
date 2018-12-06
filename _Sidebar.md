@@ -8,7 +8,7 @@
   - [EventListener](https://github.com/Nano1237/iizuna/wiki/EventListener)
   - [GlobalEventListener](https://github.com/Nano1237/iizuna/wiki/GlobalEventListener)
 - CustomEvents
-  - key.escape
+  - [key.escape](https://github.com/Nano1237/iizuna/wiki/key.escape)
 - Helpers
   - AjaxHelper
   - ComponentFactory
