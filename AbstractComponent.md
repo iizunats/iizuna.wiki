@@ -15,7 +15,7 @@ For example, the EventListener decorator attaches event listeners to **this** el
 This is the selector defined by the component decorator.
 With this variable, components can be defined dynamically so that the selector only has to be changed in one place.
 
-### public template: Template
+### public template: [Template](https://github.com/Nano1237/iizuna/wiki/Template)
 The template property is still a bit experimental.
 A template selector can be specified via the component decorator, which then searches for a <template> element in the DOM.
 We are looking for a template element whose ID is the passed template selector.
