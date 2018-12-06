@@ -1,6 +1,6 @@
 - Classes
   - [AbstractComponent](https://github.com/Nano1237/iizuna/wiki/AbstractComponent)
-  - Template
+  - [Template](https://github.com/Nano1237/iizuna/wiki/Template)
 - Decorators
   - Component
   - Debounce
