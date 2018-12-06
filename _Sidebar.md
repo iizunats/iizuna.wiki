@@ -6,7 +6,7 @@
   - [Debounce](https://github.com/Nano1237/iizuna/wiki/Debounce)
   - [ElementAttribute](https://github.com/Nano1237/iizuna/wiki/ElementAttribute)
   - [EventListener](https://github.com/Nano1237/iizuna/wiki/EventListener)
-  - GlobalEventListener
+  - [GlobalEventListener](https://github.com/Nano1237/iizuna/wiki/GlobalEventListener)
 - CustomEvents
   - key.escape
 - Helpers
