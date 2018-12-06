@@ -1,5 +1,3 @@
-# AbstractComponent
-
 All components should inherit from this class because it contains useful properties that can be accessed in the child class.
 
 ## Class Members
@@ -36,3 +34,5 @@ The structure of this property could look like this:
 ```
 
 ### internal __options: any;
+Contains all options passed through the Component Decorator. 
+This property is only used within the framework and can therefore be ignored.
