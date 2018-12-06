@@ -3,7 +3,7 @@
   - [Template](https://github.com/Nano1237/iizuna/wiki/Template)
 - Decorators
   - [Component](https://github.com/Nano1237/iizuna/wiki/Component)
-  - Debounce
+  - [Debounce](https://github.com/Nano1237/iizuna/wiki/Debounce)
   - ElementAttribute
   - EventListener
   - GlobalEventListener
