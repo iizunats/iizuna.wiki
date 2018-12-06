@@ -11,17 +11,17 @@ Since this is a getter, the most recent value of the attribute is always returne
 Contains the element that could be determined by the selector.
 For example, the EventListener decorator attaches event listeners to **this** element.
 
-### public selector: string;
+### public selector: string
 This is the selector defined by the component decorator.
 With this variable, components can be defined dynamically so that the selector only has to be changed in one place.
 
-### public template: Template;
+### public template: Template
 The template property is still a bit experimental.
 A template selector can be specified via the component decorator, which then searches for a <template> element in the DOM.
 We are looking for a template element whose ID is the passed template selector.
 Subsequently, the content of the element is then transferred to a template object, via which dynamic elements can be generated.
 
-### public children: any;
+### public children: any
 Contains all HTML elements found by the `childSelectors` property in the DOM. 
 The structure of this property could look like this:
 
