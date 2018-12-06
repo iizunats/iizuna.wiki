@@ -4,7 +4,7 @@ For this reason, this decorator has only one parameter, since no child selection
 This is quite handy in combination with the [EventHelper](https://github.com/Nano1237/iizuna/wiki/EventHelper), which triggers global [CustomEvents](https://github.com/Nano1237/iizuna/wiki/CustomEvent).
 This allows components to communicate with each other and trigger certain actions.
 
-An example is the following using the `key.escape` CustomEvent:
+An example is the following using the [`key.escape` CustomEvent](https://github.com/Nano1237/iizuna/wiki/key.escape):
 
 ```typescript
 @Component({
