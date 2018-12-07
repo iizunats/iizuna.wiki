@@ -14,7 +14,7 @@
   - [ComponentFactory](https://github.com/Nano1237/iizuna/wiki/ComponentFactory)
   - [ComponentRegistry](https://github.com/Nano1237/iizuna/wiki/ComponentRegistry)
   - ConfigRegistry
-  - debounce
+  - [debounce](https://github.com/Nano1237/iizuna/wiki/debounce-function)
   - [DomReady](https://github.com/Nano1237/iizuna/wiki/DomReady)
   - [EventHelper](https://github.com/Nano1237/iizuna/wiki/EventHelper)
   - HtmlElementUtility
