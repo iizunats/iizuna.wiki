@@ -15,7 +15,7 @@
   - [ComponentRegistry](https://github.com/Nano1237/iizuna/wiki/ComponentRegistry)
   - ConfigRegistry
   - debounce
-  - DomReady
+  - [DomReady](https://github.com/Nano1237/iizuna/wiki/DomReady)
   - [EventHelper](https://github.com/Nano1237/iizuna/wiki/EventHelper)
   - HtmlElementUtility
   - [smoothScroll](https://github.com/Nano1237/iizuna/wiki/smoothScroll)
