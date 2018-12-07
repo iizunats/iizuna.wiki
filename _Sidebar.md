@@ -11,7 +11,7 @@
   - [key.escape](https://github.com/Nano1237/iizuna/wiki/key.escape)
 - Helpers
   - [AjaxHelper](https://github.com/Nano1237/iizuna/wiki/AjaxHelper)
-  - ComponentFactory
+  - [ComponentFactory](https://github.com/Nano1237/iizuna/wiki/ComponentFactory)
   - ComponentRegistry
   - ConfigRegistry
   - debounce
