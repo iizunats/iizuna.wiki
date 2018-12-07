@@ -1,0 +1,1 @@
+What debouncing is, can be read in [this post](https://levelup.gitconnected.com/debounce-in-javascript-improve-your-applications-performance-5b01855e086). The function is used by the [Debounce](https://github.com/Nano1237/iizuna/wiki/Debounce) decorator and can also be used outside of the framework.
