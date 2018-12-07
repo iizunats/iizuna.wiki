@@ -20,6 +20,6 @@
   - HtmlElementUtility
   - [smoothScroll](https://github.com/Nano1237/iizuna/wiki/smoothScroll)
 - Interfaces
-  - OnReady
+  - [OnReady](https://github.com/Nano1237/iizuna/wiki/OnReady)
 - Polyfills
   - [CustomEvents](https://github.com/Nano1237/iizuna/wiki/CustomEvents)
