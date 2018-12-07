@@ -10,7 +10,7 @@
 - CustomEvents
   - [key.escape](https://github.com/Nano1237/iizuna/wiki/key.escape)
 - Helpers
-  - AjaxHelper
+  - [AjaxHelper](https://github.com/Nano1237/iizuna/wiki/AjaxHelper)
   - ComponentFactory
   - ComponentRegistry
   - ConfigRegistry
