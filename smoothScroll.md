@@ -1,0 +1,1 @@
+A simple function that scrolls the page to the given destination with the passed easing animation. This function is a candidate for removal because of the kind of the function. It's only used by created components so the Framework is basically the wrong place for it.
