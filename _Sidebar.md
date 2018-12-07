@@ -18,7 +18,7 @@
   - DomReady
   - EventHelper
   - HtmlElementUtility
-  - smoothScroll
+  - [smoothScroll](https://github.com/Nano1237/iizuna/wiki/smoothScroll)
 - Interfaces
   - OnReady
 - Polyfills
