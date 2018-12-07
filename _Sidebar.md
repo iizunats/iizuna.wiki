@@ -16,7 +16,7 @@
   - ConfigRegistry
   - debounce
   - DomReady
-  - EventHelper
+  - [EventHelper](https://github.com/Nano1237/iizuna/wiki/EventHelper)
   - HtmlElementUtility
   - [smoothScroll](https://github.com/Nano1237/iizuna/wiki/smoothScroll)
 - Interfaces
