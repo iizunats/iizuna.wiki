@@ -17,7 +17,7 @@
   - [debounce](https://github.com/Nano1237/iizuna/wiki/debounce-function)
   - [DomReady](https://github.com/Nano1237/iizuna/wiki/DomReady)
   - [EventHelper](https://github.com/Nano1237/iizuna/wiki/EventHelper)
-  - HtmlElementUtility
+  - [HtmlElementUtility](https://github.com/Nano1237/iizuna/wiki/HtmlElementUtility)
   - [smoothScroll](https://github.com/Nano1237/iizuna/wiki/smoothScroll)
 - Interfaces
   - [OnReady](https://github.com/Nano1237/iizuna/wiki/OnReady)
