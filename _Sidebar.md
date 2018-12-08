@@ -13,7 +13,7 @@
   - [AjaxHelper](https://github.com/Nano1237/iizuna/wiki/AjaxHelper)
   - [ComponentFactory](https://github.com/Nano1237/iizuna/wiki/ComponentFactory)
   - [ComponentRegistry](https://github.com/Nano1237/iizuna/wiki/ComponentRegistry)
-  - ConfigRegistry
+  - [ConfigRegistry](https://github.com/Nano1237/iizuna/wiki/ConfigRegistry)
   - [debounce](https://github.com/Nano1237/iizuna/wiki/debounce-function)
   - [DomReady](https://github.com/Nano1237/iizuna/wiki/DomReady)
   - [EventHelper](https://github.com/Nano1237/iizuna/wiki/EventHelper)
