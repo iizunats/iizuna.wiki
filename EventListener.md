@@ -17,6 +17,18 @@ class MyComponent extends AbstractComponent {
 	public someMethodName() {}
 }
 ```
+You can also use multiple event names separated by spaces like this:
+
+```typescript
+@Component({
+	selector: 'my-component'
+})
+class MyComponent extends AbstractComponent {
+
+	@EventListener('click change submit')//attaches a click, change and submit listener with the following functionality
+	public someMethodName() {}
+}
+```
 
 The element (s) on which the event listener is set are determined as follows:
 
