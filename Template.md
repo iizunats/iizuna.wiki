@@ -16,4 +16,10 @@ A simple getter for the html that was passed as first argument of the constructo
 ### public render(vars: any): string
 vars must be an object containing key value pairs of variable names and values.
 
-This method replaces placeholder values inside of the html ("${varName}") with the passed key-value-pairs and then returns the modified html
+This method replaces placeholder values inside of the html ("${varName}") with the passed key-value-pairs and then returns the modified html.
+
+The wrappers, which determine what is really a variable, can be customized with the following configuration:
+```typescript
+ConfigRegistry.setConfig('template.expressionWrapper',['###','###']);
+```
+If e.g. this configuration is set, the following marker would be matched `this ###variable### will be replaced`
