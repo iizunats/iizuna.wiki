@@ -21,6 +21,8 @@ A template selector can be specified via the component decorator, which then sea
 We are looking for a template element whose ID is the passed template selector.
 Subsequently, the content of the element is then transferred to a template object, via which dynamic elements can be generated.
 
+If the property is not set, but a child element of `this.element` is an HTMLTemplateElement, then that element will be used as a template.
+
 ### public children: any
 Contains all HTML elements found by the `childSelectors` property in the DOM. 
 The structure of this property could look like this:
