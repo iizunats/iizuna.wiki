@@ -18,3 +18,18 @@ class MyComponent extends AbstractComponent {
 	}
 }
 ```
+
+Like for the [EventListener](https://github.com/iizunats/iizuna/wiki) decorator it is possible to attach to multiple events at once:
+
+```typescript
+@Component({
+	selector: 'my-component'
+})
+class MyComponent extends AbstractComponent {
+
+	@GlobalEventListener('key.escape key.custom')
+	public someMethodName() {
+		console.log('do something on key escape or some custom key event!');
+	}
+}
+```
