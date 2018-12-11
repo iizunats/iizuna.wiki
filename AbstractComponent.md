@@ -23,6 +23,8 @@ Subsequently, the content of the element is then transferred to a template objec
 
 If the property is not set, but a child element of `this.element` is an HTMLTemplateElement, then that element will be used as a template.
 
+If the component element has the attribute `data-template-source` or` data-template-source`, the URL inside of this attribute will be used to get the template.
+
 ### public children: any
 Contains all HTML elements found by the `childSelectors` property in the DOM. 
 The structure of this property could look like this:
