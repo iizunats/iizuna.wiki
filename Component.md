@@ -16,3 +16,6 @@ The configuration is expected to be an array of strings corresponding to the dat
 
 ### template: string
 [The template property is described in detail here.](https://github.com/Nano1237/iizuna/wiki/AbstractComponent#public-template-template)
+
+### templateCachingEnabled: boolean = false
+The external used Template (templateUrl property) is stored inside the `localStorage` if this property is set to true
