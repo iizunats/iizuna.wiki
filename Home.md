@@ -38,6 +38,7 @@ Modals that consist of two different components.
   - [ElementAttribute](https://github.com/Nano1237/iizuna/wiki/ElementAttribute)
   - [EventListener](https://github.com/Nano1237/iizuna/wiki/EventListener)
   - [GlobalEventListener](https://github.com/Nano1237/iizuna/wiki/GlobalEventListener)
+  - [WindowEventListener](https://github.com/Nano1237/iizuna/wiki/WindowEventListener)
 - CustomEvents
   - [key.escape](https://github.com/Nano1237/iizuna/wiki/key.escape)
 - Helpers
