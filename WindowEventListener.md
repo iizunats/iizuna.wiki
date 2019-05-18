@@ -1,0 +1,2 @@
+The WindowEventListener decorator works in the same way as the [GlobalEventListener](https://github.com/Nano1237/iizuna/wiki/GlobalEventListener) Decorator, except that this decorator does not attach the event listener on `window.document` but on the `window` itself.
+For this reason, this decorator has only one parameter, since no child selection is possible.
